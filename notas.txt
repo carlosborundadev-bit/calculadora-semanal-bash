@@ -1,0 +1,6 @@
+segundo dia: practicar el uso de 'echo' para crear y escribir en archivos de texto y cat para imprimir en pantalla los escrito en los archivos
+El simbolo '>' sobreescribe es decir, borra el contenido anterior y deja el actual agregado
+El simbolo '>>' agrega contenido sin eliminar nada
+rm es un comando que borra el archivo sin el respaldo de la papeleta: usarlo con precaución y entendiendo las consecuencias del eliminado permanente
+Dia 4: Se realiza la primera calculadora simple en vscode, se abre desde la terminal, se captura el codigo y se revisan los errores, se corre el programa desde la terminal para analizar los errores
+Día 4: se corrige el espaciado en [ ] y el shebang; 3 casos limpios
