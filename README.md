@@ -1,6 +1,6 @@
-#Weekly Budget Calculator(Bash)
+# Weekly Budget Calculator (Bash)
 
-My first Bash cript. It asks for weekly income and expenses,
+My first Bash script. It asks for weekly income and expenses,
 then calculates the net result and classifies it.
 
 ## How to run
@@ -21,13 +21,13 @@ Use whole numbers (no cents).
 
 ## What I learned
 
-- Terminal coommands: pwd, ls, cd, mkdir, touch, cat, head, tail
+- Terminal commands: pwd, ls, cd, mkdir, touch, cat, head, tail
 - Redirection: > overwrites, >> appends
-- Variables, user input and aritmetics in Bash 
+- Variables, user input and arithmetics in Bash 
 - if / elif / else, and why spaces inside [ ] matter
 - Git: init, add, commit, branch, remote, push
 
-## Debbuggin story
+## Debbugging story
 
 my fisrt version had a bug: the elif line was written without
 spaces inside the brackets, so Bash treated [0 as a command ]
@@ -37,4 +37,4 @@ and confirmed clean output.
 
 ## Author
 
-Carlos Borunda - Software Egineering student (UVEG)
+Carlos Borunda - Software Engineering student (UVEG)
