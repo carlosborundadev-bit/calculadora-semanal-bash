@@ -13,11 +13,11 @@ Use whole numbers (no cents).
 
 ## Test cases
 
-│ Income │ Expenses │ Expected result │
-│--------│----------│-----------------│
-│ 5000   │ 3000     │ positive        │
-│ 3000   │ 3000     │ no profit       │
-│ 2000   │ 3000     │ negative        │ 
+| Income | Expenses | Expected result |
+|---|---|---|
+| 5000 | 3000 | positive |
+| 3000 | 3000 | no profit |
+| 2000 | 3000 | negative |
 
 ## What I learned
 
